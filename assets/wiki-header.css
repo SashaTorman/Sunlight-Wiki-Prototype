@@ -40,7 +40,7 @@
 .sl-account-link svg { width: 24px; height: 24px; }
 .sl-account-link:hover { opacity: .6; }
 .wh-sunlight a:focus-visible, .wh-sunlight button:focus-visible { outline: 2px solid #2f7bfa; outline-offset: 3px; }
-.wh-sunlight .wh-nav { display: block; padding-top: 8px !important; border-top: 0 !important; font-family: var(--sans, Arial, sans-serif); }
+.wh-sunlight .wh-nav { display: block; padding-top: 16px !important; border-top: 0 !important; font-family: var(--sans, Arial, sans-serif); }
 .wh-sunlight .wh-nav .wrap { width: min(1500px, calc(100% - 100px)); }
 .wh-sunlight .wh-nav ul { justify-content: center; }
 .wh-sunlight .wh-nav li > a { white-space: nowrap; }
