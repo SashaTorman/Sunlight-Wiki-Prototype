@@ -1,7 +1,7 @@
 /* SUNLIGHT store header with editorial navigation. */
 @font-face { font-family: "Wiki Header"; src: url("chrome/MazzardM-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "Wiki Header"; src: url("chrome/MazzardM-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
-.wh-sunlight { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e8e8e8; font-family: "Wiki Header", Arial, sans-serif; font-weight: 300; }
+.wh-sunlight { --wiki-nav-font-size: 16px; position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e8e8e8; font-family: "Wiki Header", Arial, sans-serif; font-weight: 300; }
 .wh-sunlight *, .wh-sunlight *::before, .wh-sunlight *::after { box-sizing: border-box; }
 .sl-header-wrap { width: min(1500px, calc(100% - 100px)); margin-inline: auto; }
 .sl-utility-in { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 56px; padding-block: 14px; font-size: 15px; line-height: 20px; }
@@ -43,7 +43,9 @@
 .wh-sunlight .wh-nav { display: block; padding-top: 16px !important; border-top: 0 !important; font-family: var(--sans, Arial, sans-serif); }
 .wh-sunlight .wh-nav .wrap { width: min(1500px, calc(100% - 100px)); }
 .wh-sunlight .wh-nav ul { justify-content: center; }
-.wh-sunlight .wh-nav li > a { white-space: nowrap; }
+.wh-sunlight .wh-nav li > a { white-space: nowrap; font-size: var(--wiki-nav-font-size) !important; }
+.wh-sunlight .wh-mega-links a, .wh-sunlight .wh-promo-lab, .wh-sunlight .wh-promo-t { font-size: var(--wiki-nav-font-size) !important; }
+@media (max-width: 1240px) { .wh-sunlight { --wiki-nav-font-size: 15px; } }
 @media (max-width: 1232px) {
   .sl-header-wrap, .wh-sunlight .wh-nav .wrap { width: calc(100% - 48px); }
   .sl-services { gap: 20px; }
@@ -56,9 +58,10 @@
   .sl-catalog { flex-basis: 124px; font-size: 19px; }
   .wh-sunlight .ws-bar input { font-size: 19px; }
   .wh-sunlight .wh-nav ul { gap: 20px !important; }
-  .wh-sunlight .wh-nav li > a { font-size: 14px !important; }
+  .wh-sunlight { --wiki-nav-font-size: 14px; }
 }
 @media (max-width: 1000px) {
+  .wh-sunlight { --wiki-nav-font-size: 15px; }
   .sl-utility-in { min-height: 38px; padding-block: 8px; }
   .sl-services { display: none; }
   .sl-header-wrap, .wh-sunlight .wh-nav .wrap { width: calc(100% - 32px); }
@@ -75,7 +78,7 @@
   .wh-sunlight .wh-nav .wrap::-webkit-scrollbar { display: none; }
   .wh-sunlight .wh-nav ul { width: max-content; min-width: 100%; justify-content: flex-start; gap: 24px !important; }
   .wh-sunlight .wh-nav .wh-dd { display: none; }
-  .wh-sunlight .wh-nav li > a { font-size: 15px !important; padding-block: 13px !important; }
+  .wh-sunlight .wh-nav li > a { padding-block: 13px !important; }
 }
 @media (max-width: 560px) {
   .sl-utility-in { font-size: 14px; }
