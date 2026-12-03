@@ -1,4 +1,4 @@
-/* SUNLIGHT store header with the Wiki logo and editorial navigation. */
+/* SUNLIGHT store header with editorial navigation. */
 @font-face { font-family: "Wiki Header"; src: url("chrome/MazzardM-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "Wiki Header"; src: url("chrome/MazzardM-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 .wh-sunlight { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e8e8e8; font-family: "Wiki Header", Arial, sans-serif; font-weight: 300; }
@@ -16,7 +16,7 @@
 .sl-services a:hover, .sl-location:hover { color: #777; }
 .sl-main { display: flex; align-items: center; min-height: 88px; padding-block: 16px; }
 .wh-sunlight .wh-logo { display: flex; flex: 0 0 265px; justify-content: flex-start; margin-right: 28px; }
-.wh-sunlight .wh-logo img { display: block; width: 265px; height: auto; max-width: 100%; }
+.wh-sunlight .wh-logo img { display: block; width: 265px; height: auto; max-width: 100%; aspect-ratio: 640 / 150; object-fit: contain; }
 .sl-catalog { display: flex; align-items: center; justify-content: center; flex: 0 0 143px; gap: 12px; height: 56px; background: #000; font-size: 21px; line-height: 26px; }
 .wh-sunlight .sl-catalog { color: #fff; }
 .sl-catalog:hover { background: #262626; }
@@ -40,7 +40,7 @@
 .sl-account-link svg { width: 24px; height: 24px; }
 .sl-account-link:hover { opacity: .6; }
 .wh-sunlight a:focus-visible, .wh-sunlight button:focus-visible { outline: 2px solid #2f7bfa; outline-offset: 3px; }
-.wh-sunlight .wh-nav { display: block; border-top: 1px solid #f2f2f2 !important; font-family: var(--sans, Arial, sans-serif); }
+.wh-sunlight .wh-nav { display: block; padding-top: 8px !important; border-top: 0 !important; font-family: var(--sans, Arial, sans-serif); }
 .wh-sunlight .wh-nav .wrap { width: min(1500px, calc(100% - 100px)); }
 .wh-sunlight .wh-nav ul { justify-content: center; }
 .wh-sunlight .wh-nav li > a { white-space: nowrap; }
